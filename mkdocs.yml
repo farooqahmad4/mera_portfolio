@@ -1,0 +1,24 @@
+site_name: portfolio
+sie_description: A complete portfolio of my work, including projects, blogs, and more.
+
+nav:
+  - Home: index.md
+  - skills: skills.md
+  - projects: projects.md
+  - resume: resume.md
+  - about: about.md
+  - Contact: contact.md
+  
+
+# theme: readthedocs
+theme: mkdocs
+# theme:
+#   name: material
+#   palette:
+#     - scheme: default
+#       primary: indigo
+#       accent: indigo
+#     - scheme: slate
+#       primary: indigo
+#       accent: indigo
+ 
